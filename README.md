@@ -26,3 +26,8 @@ There is nothing to install and no account to create. Your entries stay in your 
 ## Credits
 
 Exercise pictures and data: [wger](https://github.com/wger-project/wger), [free-exercise-db](https://github.com/yuhonas/free-exercise-db), [Liftosaur](https://github.com/astashov/liftosaur) and [workout.cool](https://github.com/Snouzy/workout-cool). Libraries: [Chart.js](https://github.com/chartjs/Chart.js) and [CryptoJS](https://github.com/brix/crypto-js).
+
+The app file includes resized copies of pictures from [wger](https://wger.de), shared under Creative Commons. These pictures keep their original licenses:
+
+- [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/): Everkinetic, wger.de
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): AlucardEvil40, carlos3c ([original photo](https://commons.wikimedia.org/wiki/File:Girl_doing_one_arm_shoulder_raise.jpg)), cshep442, Franpol, hans, Mariano_O, nishant0712, philip, roneydya, Rottekongen, Settebello, Workout Guru, and wger contributors who did not give a name
