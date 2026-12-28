@@ -1,0 +1,50 @@
+name: Report a bug
+description: Something in FitTracker Pro does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please leave out personal and health data, and do not attach your exported data file."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the app?
+      options:
+        - PIN screen
+        - Today
+        - Dashboard
+        - Exercise Log
+        - Measurements
+        - Schedule
+        - Periodization
+        - Import, Export or Save
+        - Somewhere else
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Edge
+        - Chrome
+        - Safari
+        - Firefox
+        - Phone or tablet browser
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: My report and screenshots contain no personal or health data
+          required: true
