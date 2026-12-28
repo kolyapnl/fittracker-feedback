@@ -6,7 +6,7 @@ A free training planner and log that runs as a single file in your browser. Plan
 
 1. **[Download the app](https://github.com/kolyapnl/fittracker-feedback/releases/latest/download/FitTracker-Pro.html)** and save it to your computer.
 2. Open the file in Edge or Chrome and enter the PIN from my email. No PIN? Message me.
-3. **[Watch the video tour](FitTracker-Pro-tour.mp4)** (under 4 minutes) to see the main features.
+3. **[Download the video tour](https://github.com/kolyapnl/fittracker-feedback/raw/main/FitTracker-Pro-tour.mp4)** (9 MB, under 4 minutes) to see the main features.
 
 There is nothing to install and no account to create. Your entries stay in your browser, so select **Save** in the app from time to time to keep a backup file.
 
